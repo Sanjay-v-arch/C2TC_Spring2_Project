@@ -1,0 +1,93 @@
+/* Make all elements use border-box to prevent overflow */
+* {
+  box-sizing: border-box;
+}
+
+/* Form container */
+.form-container {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  padding: 35px 30px;
+  margin: 40px auto;
+  max-width: 550px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  transition: transform 0.3s ease;
+  overflow: hidden; /* ensures inner content stays inside */
+}
+
+.form-container:hover {
+  transform: translateY(-5px);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px rgba(0,0,0,0.2);
+}
+
+/* Input fields */
+.form-container input {
+  width: 100%;
+  padding: 14px 15px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+  display: block;
+}
+
+/* Input focus effect */
+.form-container input:focus {
+  box-shadow: 0 0 12px rgba(255,255,255,0.7);
+  background-color: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+/* Submit button */
+.form-container button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.4s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.form-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  background: linear-gradient(45deg, #ff4b2b, #ff416c);
+}
+
+/* Responsive adjustments */
+@media(max-width: 600px) {
+  .form-container {
+    padding: 25px 20px;
+    margin: 20px 10px;
+  }
+
+  .form-container h2 {
+    font-size: 24px;
+  }
+
+  .form-container input {
+    padding: 12px 10px;
+  }
+
+  .form-container button {
+    padding: 12px;
+    font-size: 16px;
+  }
+}

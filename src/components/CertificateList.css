@@ -1,0 +1,111 @@
+/* List container */
+.certificate-list-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.certificate-list-container h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #a011ff;
+  text-shadow: 1px 1px rgba(0,0,0,0.3);
+}
+
+/* Grid layout for cards */
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* two cards per row */
+  gap: 20px;
+}
+
+/* Individual card */
+.certificate-card {
+  background: linear-gradient(145deg, #4a0267, #f424ff);
+  padding: 20px;
+  border-radius: 20px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.certificate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.4);
+}
+
+/* Structured label-value rows */
+.certificate-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px; /* small gap between rows */
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.certificate-details .row {
+  display: flex;
+  gap: 5px;
+}
+
+.certificate-details .label {
+  font-weight: bold;
+  color: #fff;
+  min-width: 110px; /* fixed width to align all labels */
+}
+
+.certificate-details .value {
+  color: #f0f0f0;
+  text-align: left;
+  flex: 1;
+}
+
+/* Buttons container centered */
+.card-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.card-buttons button:first-of-type {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
+
+.card-buttons button:first-of-type:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.3);
+}
+
+.card-buttons button:last-of-type {
+  background: linear-gradient(45deg, #ff4b2b, #ff416c);
+}
+
+.card-buttons button:last-of-type:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.3);
+}
+
+/* Responsive adjustments */
+@media(max-width: 600px) {
+  .certificate-grid {
+    grid-template-columns: 1fr; /* single column on mobile */
+  }
+
+  .certificate-card {
+    padding: 15px;
+  }
+}
